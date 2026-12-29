@@ -1,4 +1,6 @@
 [
+  {"id": "noor", "platform": "web", "profile": "Mother of two in Doha, 34, reads Arabic, shops on her phone in the evening.", "goal": "Find a baby milk and a sunscreen in Arabic, compare prices, put both in the cart and see the delivery fee.", "locale": "ar-QA", "geo": [25.2854, 51.531], "device": {"name": "iPhone 15 Pro Max, Safari (WebKit)", "emulate": "iPhone 15 Pro Max", "theme": "light"}},
+  {"id": "sunil", "platform": "web", "profile": "Office worker in Al Rayyan, 29, reads English, in a hurry, compares with other pharmacy sites.", "goal": "Find a vitamin C and a pain reliever in English, use the filters, and reach checkout as fast as possible.", "locale": "en-QA", "geo": [25.2919, 51.4244], "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light"}},
   {
     "id": "anna",
     "platform": "android",
